@@ -1,0 +1,10 @@
+# Core dependencies
+wikipedia-api>=0.6.0
+chromadb>=0.4.0
+streamlit>=1.28.0
+requests>=2.31.0
+tqdm>=4.65.0
+python-dotenv>=1.0.0
+
+# Fallback embedding (used when Ollama is unavailable)
+sentence-transformers>=2.2.0

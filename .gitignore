@@ -1,0 +1,17 @@
+data/chroma_db/
+data/sqlite/
+__pycache__/
+*.pyc
+.env
+*.db
+.DS_Store
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+diagnose.py
+testx.py
+check.py
+test_report.json
+VIDEO_SCRIPT copy.md
